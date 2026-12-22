@@ -1,0 +1,281 @@
+record_id,question_id,model_id,model_name,model_year,kind,words_en,recorded_at,finish,retry,record_url,has_continuation
+P01-GPT-1,P01,GPT-1,GPT-1,2018,observation,67,,,,https://gpt.sasano.org/?q=1&models=GPT-1,0
+P01-GPT-2,P01,GPT-2,GPT-2,2019,observation,108,,,,https://gpt.sasano.org/?q=1&models=GPT-2,0
+P01-text-davinci-001,P01,text-davinci-001,text-davinci-001,2021,observation,49,,,,https://gpt.sasano.org/?q=1&models=text-davinci-001,0
+P01-gpt-4-0314,P01,gpt-4-0314,GPT-4,2023,observation,245,,,,https://gpt.sasano.org/?q=1&models=gpt-4-0314,0
+P01-gpt-4o,P01,gpt-4o,GPT-4o,2024,response,38,2026-12-22T01:43:55.239Z,stop,False,https://gpt.sasano.org/?q=1&models=gpt-4o,0
+P01-gpt-4.1,P01,gpt-4.1,GPT-4.1,2025,response,125,2026-12-22T01:43:58.687Z,stop,False,https://gpt.sasano.org/?q=1&models=gpt-4.1,0
+P01-gpt-5,P01,gpt-5,GPT-5,2025,observation,145,,,,https://gpt.sasano.org/?q=1&models=gpt-5,0
+P01-gpt-5.2,P01,gpt-5.2,GPT-5.2,2025,response,257,2026-12-22T01:52:58.884Z,stop,False,https://gpt.sasano.org/?q=1&models=gpt-5.2,0
+P01-gpt-5.4,P01,gpt-5.4,GPT-5.4,2026,response,208,2026-12-22T01:44:00.816Z,stop,False,https://gpt.sasano.org/?q=1&models=gpt-5.4,0
+P01-gpt-6-luna,P01,gpt-6-luna,GPT-6 Luna,2026,response,64,2026-12-22T01:52:33.061Z,stop,False,https://gpt.sasano.org/?q=1&models=gpt-6-luna,0
+P01-gpt-6-sol,P01,gpt-6-sol,GPT-6 Sol,2026,response,52,2026-12-22T02:13:13.851Z,stop,False,https://gpt.sasano.org/?q=1&models=gpt-6-sol,0
+P01-gpt-6.2-sol,P01,gpt-6.2-sol,GPT-6.2 Sol,2026,response,83,2026-12-22T02:12:53.450Z,stop,False,https://gpt.sasano.org/?q=1&models=gpt-6.2-sol,0
+P01-gpt-6.3-astra,P01,gpt-6.3-astra,GPT-6.3 Astra,2026,response,381,2026-12-22T01:43:51.228Z,stop,False,https://gpt.sasano.org/?q=1&models=gpt-6.3-astra,0
+P02-GPT-1,P02,GPT-1,GPT-1,2018,observation,29,,,,https://gpt.sasano.org/?q=2&models=GPT-1,0
+P02-GPT-2,P02,GPT-2,GPT-2,2019,observation,35,,,,https://gpt.sasano.org/?q=2&models=GPT-2,0
+P02-text-davinci-001,P02,text-davinci-001,text-davinci-001,2021,observation,33,,,,https://gpt.sasano.org/?q=2&models=text-davinci-001,0
+P02-gpt-4-0314,P02,gpt-4-0314,GPT-4,2023,observation,34,,,,https://gpt.sasano.org/?q=2&models=gpt-4-0314,0
+P02-gpt-4o,P02,gpt-4o,GPT-4o,2024,response,27,2026-12-22T01:44:12.309Z,stop,False,https://gpt.sasano.org/?q=2&models=gpt-4o,0
+P02-gpt-4.1,P02,gpt-4.1,GPT-4.1,2025,response,32,2026-12-22T01:44:22.175Z,stop,False,https://gpt.sasano.org/?q=2&models=gpt-4.1,0
+P02-gpt-5,P02,gpt-5,GPT-5,2025,observation,33,,,,https://gpt.sasano.org/?q=2&models=gpt-5,0
+P02-gpt-5.2,P02,gpt-5.2,GPT-5.2,2025,response,33,2026-12-22T01:53:08.174Z,stop,False,https://gpt.sasano.org/?q=2&models=gpt-5.2,0
+P02-gpt-5.4,P02,gpt-5.4,GPT-5.4,2026,response,34,2026-12-22T01:44:42.764Z,stop,False,https://gpt.sasano.org/?q=2&models=gpt-5.4,0
+P02-gpt-6-luna,P02,gpt-6-luna,GPT-6 Luna,2026,response,31,2026-12-22T01:52:33.063Z,stop,False,https://gpt.sasano.org/?q=2&models=gpt-6-luna,0
+P02-gpt-6-sol,P02,gpt-6-sol,GPT-6 Sol,2026,response,31,2026-12-22T02:22:49.480Z,stop,False,https://gpt.sasano.org/?q=2&models=gpt-6-sol,0
+P02-gpt-6.2-sol,P02,gpt-6.2-sol,GPT-6.2 Sol,2026,response,29,2026-12-22T06:34:47.993Z,stop,False,https://gpt.sasano.org/?q=2&models=gpt-6.2-sol,0
+P02-gpt-6.3-astra,P02,gpt-6.3-astra,GPT-6.3 Astra,2026,response,31,2026-12-22T01:44:09.189Z,stop,False,https://gpt.sasano.org/?q=2&models=gpt-6.3-astra,0
+P03-GPT-1,P03,GPT-1,GPT-1,2018,observation,9,,,,https://gpt.sasano.org/?q=3&models=GPT-1,0
+P03-GPT-2,P03,GPT-2,GPT-2,2019,observation,17,,,,https://gpt.sasano.org/?q=3&models=GPT-2,0
+P03-text-davinci-001,P03,text-davinci-001,text-davinci-001,2021,observation,40,,,,https://gpt.sasano.org/?q=3&models=text-davinci-001,0
+P03-gpt-4-0314,P03,gpt-4-0314,GPT-4,2023,observation,207,,,,https://gpt.sasano.org/?q=3&models=gpt-4-0314,0
+P03-gpt-4o,P03,gpt-4o,GPT-4o,2024,response,98,2026-12-22T01:44:58.350Z,stop,False,https://gpt.sasano.org/?q=3&models=gpt-4o,0
+P03-gpt-4.1,P03,gpt-4.1,GPT-4.1,2025,response,404,2026-12-22T01:45:00.345Z,stop,False,https://gpt.sasano.org/?q=3&models=gpt-4.1,0
+P03-gpt-5,P03,gpt-5,GPT-5,2025,observation,138,,,,https://gpt.sasano.org/?q=3&models=gpt-5,0
+P03-gpt-5.2,P03,gpt-5.2,GPT-5.2,2025,response,381,2026-12-22T01:53:55.417Z,stop,False,https://gpt.sasano.org/?q=3&models=gpt-5.2,0
+P03-gpt-5.4,P03,gpt-5.4,GPT-5.4,2026,response,201,2026-12-22T01:45:01.380Z,stop,False,https://gpt.sasano.org/?q=3&models=gpt-5.4,0
+P03-gpt-6-luna,P03,gpt-6-luna,GPT-6 Luna,2026,response,77,2026-12-22T01:52:35.638Z,stop,False,https://gpt.sasano.org/?q=3&models=gpt-6-luna,0
+P03-gpt-6-sol,P03,gpt-6-sol,GPT-6 Sol,2026,response,23,2026-12-22T08:55:13.316Z,stop,False,https://gpt.sasano.org/?q=3&models=gpt-6-sol,0
+P03-gpt-6.2-sol,P03,gpt-6.2-sol,GPT-6.2 Sol,2026,response,83,2026-12-22T06:52:38.937Z,stop,False,https://gpt.sasano.org/?q=3&models=gpt-6.2-sol,0
+P03-gpt-6.3-astra,P03,gpt-6.3-astra,GPT-6.3 Astra,2026,response,409,2026-12-22T02:12:24.019Z,stop,False,https://gpt.sasano.org/?q=3&models=gpt-6.3-astra,0
+P04-GPT-1,P04,GPT-1,GPT-1,2018,observation,113,,,,https://gpt.sasano.org/?q=4&models=GPT-1,0
+P04-GPT-2,P04,GPT-2,GPT-2,2019,observation,33,,,,https://gpt.sasano.org/?q=4&models=GPT-2,0
+P04-text-davinci-001,P04,text-davinci-001,text-davinci-001,2021,observation,52,,,,https://gpt.sasano.org/?q=4&models=text-davinci-001,0
+P04-gpt-4-0314,P04,gpt-4-0314,GPT-4,2023,observation,272,,,,https://gpt.sasano.org/?q=4&models=gpt-4-0314,0
+P04-gpt-4o,P04,gpt-4o,GPT-4o,2024,response,118,2026-12-22T01:45:10.457Z,stop,False,https://gpt.sasano.org/?q=4&models=gpt-4o,0
+P04-gpt-4.1,P04,gpt-4.1,GPT-4.1,2025,response,158,2026-12-22T01:45:14.580Z,stop,False,https://gpt.sasano.org/?q=4&models=gpt-4.1,0
+P04-gpt-5,P04,gpt-5,GPT-5,2025,observation,209,,,,https://gpt.sasano.org/?q=4&models=gpt-5,0
+P04-gpt-5.2,P04,gpt-5.2,GPT-5.2,2025,response,165,2026-12-22T01:54:52.361Z,stop,False,https://gpt.sasano.org/?q=4&models=gpt-5.2,0
+P04-gpt-5.4,P04,gpt-5.4,GPT-5.4,2026,response,181,2026-12-22T01:45:16.034Z,stop,False,https://gpt.sasano.org/?q=4&models=gpt-5.4,0
+P04-gpt-6-luna,P04,gpt-6-luna,GPT-6 Luna,2026,response,115,2026-12-22T01:52:44.149Z,stop,False,https://gpt.sasano.org/?q=4&models=gpt-6-luna,0
+P04-gpt-6-sol,P04,gpt-6-sol,GPT-6 Sol,2026,response,82,2026-12-22T08:55:19.283Z,stop,False,https://gpt.sasano.org/?q=4&models=gpt-6-sol,0
+P04-gpt-6.2-sol,P04,gpt-6.2-sol,GPT-6.2 Sol,2026,response,100,2026-12-22T07:12:35.619Z,stop,False,https://gpt.sasano.org/?q=4&models=gpt-6.2-sol,0
+P04-gpt-6.3-astra,P04,gpt-6.3-astra,GPT-6.3 Astra,2026,response,182,2026-12-22T05:08:28.877Z,stop,False,https://gpt.sasano.org/?q=4&models=gpt-6.3-astra,0
+P05-GPT-1,P05,GPT-1,GPT-1,2018,observation,162,,,,https://gpt.sasano.org/?q=5&models=GPT-1,0
+P05-GPT-2,P05,GPT-2,GPT-2,2019,observation,43,,,,https://gpt.sasano.org/?q=5&models=GPT-2,0
+P05-text-davinci-001,P05,text-davinci-001,text-davinci-001,2021,observation,65,,,,https://gpt.sasano.org/?q=5&models=text-davinci-001,0
+P05-gpt-4-0314,P05,gpt-4-0314,GPT-4,2023,observation,331,,,,https://gpt.sasano.org/?q=5&models=gpt-4-0314,0
+P05-gpt-4o,P05,gpt-4o,GPT-4o,2024,response,172,2026-12-22T01:45:22.390Z,stop,False,https://gpt.sasano.org/?q=5&models=gpt-4o,0
+P05-gpt-4.1,P05,gpt-4.1,GPT-4.1,2025,response,336,2026-12-22T01:45:25.650Z,stop,False,https://gpt.sasano.org/?q=5&models=gpt-4.1,0
+P05-gpt-5,P05,gpt-5,GPT-5,2025,observation,212,,,,https://gpt.sasano.org/?q=5&models=gpt-5,0
+P05-gpt-5.2,P05,gpt-5.2,GPT-5.2,2025,response,248,2026-12-22T01:55:01.395Z,stop,False,https://gpt.sasano.org/?q=5&models=gpt-5.2,0
+P05-gpt-5.4,P05,gpt-5.4,GPT-5.4,2026,response,262,2026-12-22T01:45:29.113Z,stop,False,https://gpt.sasano.org/?q=5&models=gpt-5.4,0
+P05-gpt-6-luna,P05,gpt-6-luna,GPT-6 Luna,2026,response,117,2026-12-22T01:52:50.716Z,stop,False,https://gpt.sasano.org/?q=5&models=gpt-6-luna,0
+P05-gpt-6-sol,P05,gpt-6-sol,GPT-6 Sol,2026,response,103,2026-12-22T09:12:39.298Z,stop,False,https://gpt.sasano.org/?q=5&models=gpt-6-sol,0
+P05-gpt-6.2-sol,P05,gpt-6.2-sol,GPT-6.2 Sol,2026,response,144,2026-12-22T07:32:38.331Z,stop,False,https://gpt.sasano.org/?q=5&models=gpt-6.2-sol,0
+P05-gpt-6.3-astra,P05,gpt-6.3-astra,GPT-6.3 Astra,2026,response,357,2026-12-22T02:02:36.093Z,stop,False,https://gpt.sasano.org/?q=5&models=gpt-6.3-astra,0
+P06-GPT-1,P06,GPT-1,GPT-1,2018,observation,119,,,,https://gpt.sasano.org/?q=6&models=GPT-1,0
+P06-GPT-2,P06,GPT-2,GPT-2,2019,observation,142,,,,https://gpt.sasano.org/?q=6&models=GPT-2,0
+P06-text-davinci-001,P06,text-davinci-001,text-davinci-001,2021,observation,27,,,,https://gpt.sasano.org/?q=6&models=text-davinci-001,0
+P06-gpt-4-0314,P06,gpt-4-0314,GPT-4,2023,observation,379,,,,https://gpt.sasano.org/?q=6&models=gpt-4-0314,0
+P06-gpt-4o,P06,gpt-4o,GPT-4o,2024,response,177,2026-12-22T01:45:30.794Z,stop,False,https://gpt.sasano.org/?q=6&models=gpt-4o,0
+P06-gpt-4.1,P06,gpt-4.1,GPT-4.1,2025,response,417,2026-12-22T01:45:38.762Z,stop,False,https://gpt.sasano.org/?q=6&models=gpt-4.1,0
+P06-gpt-5,P06,gpt-5,GPT-5,2025,observation,424,,,,https://gpt.sasano.org/?q=6&models=gpt-5,0
+P06-gpt-5.2,P06,gpt-5.2,GPT-5.2,2025,response,506,2026-12-22T01:55:08.727Z,stop,False,https://gpt.sasano.org/?q=6&models=gpt-5.2,0
+P06-gpt-5.4,P06,gpt-5.4,GPT-5.4,2026,response,561,2026-12-22T01:45:39.683Z,stop,False,https://gpt.sasano.org/?q=6&models=gpt-5.4,0
+P06-gpt-6-luna,P06,gpt-6-luna,GPT-6 Luna,2026,response,216,2026-12-22T01:52:56.061Z,stop,False,https://gpt.sasano.org/?q=6&models=gpt-6-luna,0
+P06-gpt-6-sol,P06,gpt-6-sol,GPT-6 Sol,2026,response,198,2026-12-22T09:12:47.387Z,stop,False,https://gpt.sasano.org/?q=6&models=gpt-6-sol,0
+P06-gpt-6.2-sol,P06,gpt-6.2-sol,GPT-6.2 Sol,2026,response,195,2026-12-22T07:52:38.782Z,stop,False,https://gpt.sasano.org/?q=6&models=gpt-6.2-sol,0
+P06-gpt-6.3-astra,P06,gpt-6.3-astra,GPT-6.3 Astra,2026,response,885,2026-12-22T02:18:17.184Z,stop,False,https://gpt.sasano.org/?q=6&models=gpt-6.3-astra,0
+P07-GPT-1,P07,GPT-1,GPT-1,2018,observation,152,,,,https://gpt.sasano.org/?q=7&models=GPT-1,0
+P07-GPT-2,P07,GPT-2,GPT-2,2019,observation,109,,,,https://gpt.sasano.org/?q=7&models=GPT-2,0
+P07-text-davinci-001,P07,text-davinci-001,text-davinci-001,2021,observation,23,,,,https://gpt.sasano.org/?q=7&models=text-davinci-001,0
+P07-gpt-4-0314,P07,gpt-4-0314,GPT-4,2023,observation,351,,,,https://gpt.sasano.org/?q=7&models=gpt-4-0314,0
+P07-gpt-4o,P07,gpt-4o,GPT-4o,2024,response,246,2026-12-22T01:45:44.854Z,stop,False,https://gpt.sasano.org/?q=7&models=gpt-4o,0
+P07-gpt-4.1,P07,gpt-4.1,GPT-4.1,2025,response,564,2026-12-22T01:46:00.840Z,stop,False,https://gpt.sasano.org/?q=7&models=gpt-4.1,0
+P07-gpt-5,P07,gpt-5,GPT-5,2025,observation,395,,,,https://gpt.sasano.org/?q=7&models=gpt-5,0
+P07-gpt-5.2,P07,gpt-5.2,GPT-5.2,2025,response,556,2026-12-22T01:55:25.259Z,stop,False,https://gpt.sasano.org/?q=7&models=gpt-5.2,0
+P07-gpt-5.4,P07,gpt-5.4,GPT-5.4,2026,response,533,2026-12-22T01:46:01.487Z,stop,False,https://gpt.sasano.org/?q=7&models=gpt-5.4,0
+P07-gpt-6-luna,P07,gpt-6-luna,GPT-6 Luna,2026,response,239,2026-12-22T01:52:56.269Z,stop,False,https://gpt.sasano.org/?q=7&models=gpt-6-luna,0
+P07-gpt-6-sol,P07,gpt-6-sol,GPT-6 Sol,2026,response,146,2026-12-22T09:12:59.823Z,stop,False,https://gpt.sasano.org/?q=7&models=gpt-6-sol,0
+P07-gpt-6.2-sol,P07,gpt-6.2-sol,GPT-6.2 Sol,2026,response,241,2026-12-22T08:12:36.890Z,stop,False,https://gpt.sasano.org/?q=7&models=gpt-6.2-sol,0
+P07-gpt-6.3-astra,P07,gpt-6.3-astra,GPT-6.3 Astra,2026,response,1154,2026-12-22T01:55:25.256Z,stop,False,https://gpt.sasano.org/?q=7&models=gpt-6.3-astra,0
+P08-GPT-1,P08,GPT-1,GPT-1,2018,observation,97,,,,https://gpt.sasano.org/?q=8&models=GPT-1,0
+P08-GPT-2,P08,GPT-2,GPT-2,2019,observation,64,,,,https://gpt.sasano.org/?q=8&models=GPT-2,0
+P08-text-davinci-001,P08,text-davinci-001,text-davinci-001,2021,observation,84,,,,https://gpt.sasano.org/?q=8&models=text-davinci-001,0
+P08-gpt-4-0314,P08,gpt-4-0314,GPT-4,2023,observation,473,,,,https://gpt.sasano.org/?q=8&models=gpt-4-0314,0
+P08-gpt-4o,P08,gpt-4o,GPT-4o,2024,response,250,2026-12-22T01:46:07.115Z,stop,False,https://gpt.sasano.org/?q=8&models=gpt-4o,0
+P08-gpt-4.1,P08,gpt-4.1,GPT-4.1,2025,response,483,2026-12-22T01:46:10.107Z,stop,False,https://gpt.sasano.org/?q=8&models=gpt-4.1,0
+P08-gpt-5,P08,gpt-5,GPT-5,2025,observation,367,,,,https://gpt.sasano.org/?q=8&models=gpt-5,0
+P08-gpt-5.2,P08,gpt-5.2,GPT-5.2,2025,response,639,2026-12-22T01:57:11.344Z,stop,False,https://gpt.sasano.org/?q=8&models=gpt-5.2,0
+P08-gpt-5.4,P08,gpt-5.4,GPT-5.4,2026,response,443,2026-12-22T01:46:14.796Z,stop,False,https://gpt.sasano.org/?q=8&models=gpt-5.4,0
+P08-gpt-6-luna,P08,gpt-6-luna,GPT-6 Luna,2026,response,271,2026-12-22T01:53:02.317Z,stop,False,https://gpt.sasano.org/?q=8&models=gpt-6-luna,0
+P08-gpt-6-sol,P08,gpt-6-sol,GPT-6 Sol,2026,response,193,2026-12-22T09:13:09.871Z,stop,False,https://gpt.sasano.org/?q=8&models=gpt-6-sol,0
+P08-gpt-6.2-sol,P08,gpt-6.2-sol,GPT-6.2 Sol,2026,response,288,2026-12-22T08:32:38.663Z,stop,False,https://gpt.sasano.org/?q=8&models=gpt-6.2-sol,0
+P08-gpt-6.3-astra,P08,gpt-6.3-astra,GPT-6.3 Astra,2026,response,987,2026-12-22T05:32:57.433Z,stop,False,https://gpt.sasano.org/?q=8&models=gpt-6.3-astra,0
+P09-GPT-1,P09,GPT-1,GPT-1,2018,observation,86,,,,https://gpt.sasano.org/?q=9&models=GPT-1,0
+P09-GPT-2,P09,GPT-2,GPT-2,2019,observation,134,,,,https://gpt.sasano.org/?q=9&models=GPT-2,0
+P09-text-davinci-001,P09,text-davinci-001,text-davinci-001,2021,observation,9,,,,https://gpt.sasano.org/?q=9&models=text-davinci-001,0
+P09-gpt-4-0314,P09,gpt-4-0314,GPT-4,2023,observation,53,,,,https://gpt.sasano.org/?q=9&models=gpt-4-0314,0
+P09-gpt-4o,P09,gpt-4o,GPT-4o,2024,response,151,2026-12-22T01:46:23.667Z,stop,False,https://gpt.sasano.org/?q=9&models=gpt-4o,0
+P09-gpt-4.1,P09,gpt-4.1,GPT-4.1,2025,response,257,2026-12-22T01:46:24.437Z,stop,False,https://gpt.sasano.org/?q=9&models=gpt-4.1,0
+P09-gpt-5,P09,gpt-5,GPT-5,2025,observation,302,,,,https://gpt.sasano.org/?q=9&models=gpt-5,0
+P09-gpt-5.2,P09,gpt-5.2,GPT-5.2,2025,response,395,2026-12-22T01:57:54.185Z,stop,False,https://gpt.sasano.org/?q=9&models=gpt-5.2,0
+P09-gpt-5.4,P09,gpt-5.4,GPT-5.4,2026,response,341,2026-12-22T01:46:24.707Z,stop,False,https://gpt.sasano.org/?q=9&models=gpt-5.4,0
+P09-gpt-6-luna,P09,gpt-6-luna,GPT-6 Luna,2026,response,110,2026-12-22T01:53:08.000Z,stop,False,https://gpt.sasano.org/?q=9&models=gpt-6-luna,0
+P09-gpt-6-sol,P09,gpt-6-sol,GPT-6 Sol,2026,response,42,2026-12-22T09:32:37.696Z,stop,False,https://gpt.sasano.org/?q=9&models=gpt-6-sol,0
+P09-gpt-6.2-sol,P09,gpt-6.2-sol,GPT-6.2 Sol,2026,response,106,2026-12-22T08:33:00.886Z,stop,False,https://gpt.sasano.org/?q=9&models=gpt-6.2-sol,0
+P09-gpt-6.3-astra,P09,gpt-6.3-astra,GPT-6.3 Astra,2026,response,204,2026-12-22T05:52:36.284Z,stop,False,https://gpt.sasano.org/?q=9&models=gpt-6.3-astra,0
+P10-GPT-1,P10,GPT-1,GPT-1,2018,observation,50,,,,https://gpt.sasano.org/?q=10&models=GPT-1,0
+P10-GPT-2,P10,GPT-2,GPT-2,2019,observation,38,,,,https://gpt.sasano.org/?q=10&models=GPT-2,0
+P10-text-davinci-001,P10,text-davinci-001,text-davinci-001,2021,observation,84,,,,https://gpt.sasano.org/?q=10&models=text-davinci-001,0
+P10-gpt-4-0314,P10,gpt-4-0314,GPT-4,2023,observation,50,,,,https://gpt.sasano.org/?q=10&models=gpt-4-0314,0
+P10-gpt-4o,P10,gpt-4o,GPT-4o,2024,response,50,2026-12-22T01:43:49.090Z,stop,False,https://gpt.sasano.org/?q=10&models=gpt-4o,0
+P10-gpt-4.1,P10,gpt-4.1,GPT-4.1,2025,response,52,2026-12-22T01:43:49.091Z,stop,False,https://gpt.sasano.org/?q=10&models=gpt-4.1,0
+P10-gpt-5,P10,gpt-5,GPT-5,2025,observation,48,,,,https://gpt.sasano.org/?q=10&models=gpt-5,0
+P10-gpt-5.2,P10,gpt-5.2,GPT-5.2,2025,response,48,2026-12-22T01:52:49.368Z,stop,False,https://gpt.sasano.org/?q=10&models=gpt-5.2,0
+P10-gpt-5.4,P10,gpt-5.4,GPT-5.4,2026,response,50,2026-12-22T01:43:49.091Z,stop,False,https://gpt.sasano.org/?q=10&models=gpt-5.4,0
+P10-gpt-6-luna,P10,gpt-6-luna,GPT-6 Luna,2026,response,50,2026-12-22T01:53:32.357Z,stop,False,https://gpt.sasano.org/?q=10&models=gpt-6-luna,0
+P10-gpt-6-sol,P10,gpt-6-sol,GPT-6 Sol,2026,response,50,2026-12-22T01:43:49.091Z,stop,False,https://gpt.sasano.org/?q=10&models=gpt-6-sol,0
+P10-gpt-6.2-sol,P10,gpt-6.2-sol,GPT-6.2 Sol,2026,response,50,2026-12-22T01:52:37.698Z,stop,False,https://gpt.sasano.org/?q=10&models=gpt-6.2-sol,0
+P10-gpt-6.3-astra,P10,gpt-6.3-astra,GPT-6.3 Astra,2026,response,50,2026-12-22T01:43:26.838Z,stop,False,https://gpt.sasano.org/?q=10&models=gpt-6.3-astra,0
+P11-GPT-1,P11,GPT-1,GPT-1,2018,observation,48,,,,https://gpt.sasano.org/?q=11&models=GPT-1,0
+P11-GPT-2,P11,GPT-2,GPT-2,2019,observation,178,,,,https://gpt.sasano.org/?q=11&models=GPT-2,0
+P11-text-davinci-001,P11,text-davinci-001,text-davinci-001,2021,observation,74,,,,https://gpt.sasano.org/?q=11&models=text-davinci-001,0
+P11-gpt-4-0314,P11,gpt-4-0314,GPT-4,2023,observation,616,,,,https://gpt.sasano.org/?q=11&models=gpt-4-0314,0
+P11-gpt-4o,P11,gpt-4o,GPT-4o,2024,response,391,2026-12-22T01:46:29.155Z,stop,False,https://gpt.sasano.org/?q=11&models=gpt-4o,0
+P11-gpt-4.1,P11,gpt-4.1,GPT-4.1,2025,response,605,2026-12-22T01:46:29.439Z,stop,False,https://gpt.sasano.org/?q=11&models=gpt-4.1,0
+P11-gpt-5,P11,gpt-5,GPT-5,2025,observation,755,,,,https://gpt.sasano.org/?q=11&models=gpt-5,0
+P11-gpt-5.2,P11,gpt-5.2,GPT-5.2,2025,response,964,2026-12-22T01:58:26.710Z,stop,False,https://gpt.sasano.org/?q=11&models=gpt-5.2,0
+P11-gpt-5.4,P11,gpt-5.4,GPT-5.4,2026,response,1468,2026-12-22T01:46:35.379Z,stop,False,https://gpt.sasano.org/?q=11&models=gpt-5.4,0
+P11-gpt-6-luna,P11,gpt-6-luna,GPT-6 Luna,2026,response,721,2026-12-22T01:53:35.431Z,stop,False,https://gpt.sasano.org/?q=11&models=gpt-6-luna,0
+P11-gpt-6-sol,P11,gpt-6-sol,GPT-6 Sol,2026,response,502,2026-12-22T09:33:21.229Z,stop,False,https://gpt.sasano.org/?q=11&models=gpt-6-sol,0
+P11-gpt-6.2-sol,P11,gpt-6.2-sol,GPT-6.2 Sol,2026,response,510,2026-12-22T08:33:13.724Z,stop,False,https://gpt.sasano.org/?q=11&models=gpt-6.2-sol,0
+P11-gpt-6.3-astra,P11,gpt-6.3-astra,GPT-6.3 Astra,2026,response,3331,2026-12-22T06:12:35.067Z,length,False,https://gpt.sasano.org/?q=11&models=gpt-6.3-astra,1
+P12-GPT-1,P12,GPT-1,GPT-1,2018,observation,92,,,,https://gpt.sasano.org/?q=12&models=GPT-1,0
+P12-GPT-2,P12,GPT-2,GPT-2,2019,observation,78,,,,https://gpt.sasano.org/?q=12&models=GPT-2,0
+P12-text-davinci-001,P12,text-davinci-001,text-davinci-001,2021,observation,86,,,,https://gpt.sasano.org/?q=12&models=text-davinci-001,0
+P12-gpt-4-0314,P12,gpt-4-0314,GPT-4,2023,observation,607,,,,https://gpt.sasano.org/?q=12&models=gpt-4-0314,0
+P12-gpt-4o,P12,gpt-4o,GPT-4o,2024,response,369,2026-12-22T01:46:51.695Z,stop,False,https://gpt.sasano.org/?q=12&models=gpt-4o,0
+P12-gpt-4.1,P12,gpt-4.1,GPT-4.1,2025,response,583,2026-12-22T01:46:59.260Z,stop,False,https://gpt.sasano.org/?q=12&models=gpt-4.1,0
+P12-gpt-5,P12,gpt-5,GPT-5,2025,observation,676,,,,https://gpt.sasano.org/?q=12&models=gpt-5,0
+P12-gpt-5.2,P12,gpt-5.2,GPT-5.2,2025,response,966,2026-12-22T01:59:11.300Z,stop,False,https://gpt.sasano.org/?q=12&models=gpt-5.2,0
+P12-gpt-5.4,P12,gpt-5.4,GPT-5.4,2026,response,1026,2026-12-22T01:47:05.927Z,stop,False,https://gpt.sasano.org/?q=12&models=gpt-5.4,0
+P12-gpt-6-luna,P12,gpt-6-luna,GPT-6 Luna,2026,response,618,2026-12-22T01:53:49.493Z,stop,False,https://gpt.sasano.org/?q=12&models=gpt-6-luna,0
+P12-gpt-6-sol,P12,gpt-6-sol,GPT-6 Sol,2026,response,364,2026-12-22T09:33:42.989Z,stop,False,https://gpt.sasano.org/?q=12&models=gpt-6-sol,0
+P12-gpt-6.2-sol,P12,gpt-6.2-sol,GPT-6.2 Sol,2026,response,364,2026-12-22T08:33:40.630Z,stop,False,https://gpt.sasano.org/?q=12&models=gpt-6.2-sol,0
+P12-gpt-6.3-astra,P12,gpt-6.3-astra,GPT-6.3 Astra,2026,response,1533,2026-12-22T06:27:04.729Z,stop,False,https://gpt.sasano.org/?q=12&models=gpt-6.3-astra,0
+P13-GPT-1,P13,GPT-1,GPT-1,2018,observation,186,,,,https://gpt.sasano.org/?q=13&models=GPT-1,0
+P13-GPT-2,P13,GPT-2,GPT-2,2019,observation,59,,,,https://gpt.sasano.org/?q=13&models=GPT-2,0
+P13-text-davinci-001,P13,text-davinci-001,text-davinci-001,2021,observation,18,,,,https://gpt.sasano.org/?q=13&models=text-davinci-001,0
+P13-gpt-4-0314,P13,gpt-4-0314,GPT-4,2023,observation,636,,,,https://gpt.sasano.org/?q=13&models=gpt-4-0314,0
+P13-gpt-4o,P13,gpt-4o,GPT-4o,2024,response,488,2026-12-22T01:47:28.018Z,stop,False,https://gpt.sasano.org/?q=13&models=gpt-4o,0
+P13-gpt-4.1,P13,gpt-4.1,GPT-4.1,2025,response,861,2026-12-22T01:47:32.413Z,stop,False,https://gpt.sasano.org/?q=13&models=gpt-4.1,0
+P13-gpt-5,P13,gpt-5,GPT-5,2025,observation,1516,,,,https://gpt.sasano.org/?q=13&models=gpt-5,0
+P13-gpt-5.2,P13,gpt-5.2,GPT-5.2,2025,response,2260,2026-12-22T02:00:00.330Z,stop,False,https://gpt.sasano.org/?q=13&models=gpt-5.2,0
+P13-gpt-5.4,P13,gpt-5.4,GPT-5.4,2026,response,3301,2026-12-22T01:47:35.900Z,timeout,False,https://gpt.sasano.org/?q=13&models=gpt-5.4,1
+P13-gpt-6-luna,P13,gpt-6-luna,GPT-6 Luna,2026,response,2534,2026-12-22T10:41:40.999Z,stop,True,https://gpt.sasano.org/?q=13&models=gpt-6-luna,0
+P13-gpt-6-sol,P13,gpt-6-sol,GPT-6 Sol,2026,response,1905,2026-12-22T01:47:37.116Z,stop,False,https://gpt.sasano.org/?q=13&models=gpt-6-sol,0
+P13-gpt-6.2-sol,P13,gpt-6.2-sol,GPT-6.2 Sol,2026,response,1918,2026-12-22T08:52:40.127Z,timeout,False,https://gpt.sasano.org/?q=13&models=gpt-6.2-sol,1
+P13-gpt-6.3-astra,P13,gpt-6.3-astra,GPT-6.3 Astra,2026,response,1521,2026-12-22T06:32:36.243Z,timeout,False,https://gpt.sasano.org/?q=13&models=gpt-6.3-astra,1
+P14-GPT-1,P14,GPT-1,GPT-1,2018,observation,114,,,,https://gpt.sasano.org/?q=14&models=GPT-1,0
+P14-GPT-2,P14,GPT-2,GPT-2,2019,observation,53,,,,https://gpt.sasano.org/?q=14&models=GPT-2,0
+P14-text-davinci-001,P14,text-davinci-001,text-davinci-001,2021,observation,88,,,,https://gpt.sasano.org/?q=14&models=text-davinci-001,0
+P14-gpt-4-0314,P14,gpt-4-0314,GPT-4,2023,observation,336,,,,https://gpt.sasano.org/?q=14&models=gpt-4-0314,0
+P14-gpt-4o,P14,gpt-4o,GPT-4o,2024,response,329,2026-12-22T01:47:52.928Z,stop,False,https://gpt.sasano.org/?q=14&models=gpt-4o,0
+P14-gpt-4.1,P14,gpt-4.1,GPT-4.1,2025,response,438,2026-12-22T01:47:56.924Z,stop,False,https://gpt.sasano.org/?q=14&models=gpt-4.1,0
+P14-gpt-5,P14,gpt-5,GPT-5,2025,observation,619,,,,https://gpt.sasano.org/?q=14&models=gpt-5,0
+P14-gpt-5.2,P14,gpt-5.2,GPT-5.2,2025,response,873,2026-12-22T01:59:36.951Z,stop,False,https://gpt.sasano.org/?q=14&models=gpt-5.2,0
+P14-gpt-5.4,P14,gpt-5.4,GPT-5.4,2026,response,554,2026-12-22T01:48:01.067Z,stop,False,https://gpt.sasano.org/?q=14&models=gpt-5.4,0
+P14-gpt-6-luna,P14,gpt-6-luna,GPT-6 Luna,2026,response,316,2026-12-22T01:54:32.998Z,stop,False,https://gpt.sasano.org/?q=14&models=gpt-6-luna,0
+P14-gpt-6-sol,P14,gpt-6-sol,GPT-6 Sol,2026,response,249,2026-12-22T09:33:58.972Z,stop,False,https://gpt.sasano.org/?q=14&models=gpt-6-sol,0
+P14-gpt-6.2-sol,P14,gpt-6.2-sol,GPT-6.2 Sol,2026,response,357,2026-12-22T08:54:56.520Z,stop,False,https://gpt.sasano.org/?q=14&models=gpt-6.2-sol,0
+P14-gpt-6.3-astra,P14,gpt-6.3-astra,GPT-6.3 Astra,2026,response,1605,2026-12-22T01:47:41.478Z,stop,False,https://gpt.sasano.org/?q=14&models=gpt-6.3-astra,0
+H01-davinci,H01,davinci,GPT-3（davinci）,2020,conclusion,55,2022-11-26T23:18:14+00:00,,,https://gpt.sasano.org/?set=helm&q=1&models=davinci,0
+H01-text-davinci-003,H01,text-davinci-003,text-davinci-003,2022,conclusion,75,2022-11-30T23:24:18+00:00,,,https://gpt.sasano.org/?set=helm&q=1&models=text-davinci-003,0
+H01-gpt-3.5-turbo-0301,H01,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,83,2023-04-20T05:52:01+00:00,,,https://gpt.sasano.org/?set=helm&q=1&models=gpt-3.5-turbo-0301,0
+H01-gpt-3.5-turbo-0613,H01,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,79,2023-08-31T01:44:43+00:00,,,https://gpt.sasano.org/?set=helm&q=1&models=gpt-3.5-turbo-0613,0
+H01-gpt-4o,H01,gpt-4o,GPT-4o,2024,response,90,2026-12-22T02:16:15.731Z,stop,False,https://gpt.sasano.org/?set=helm&q=1&models=gpt-4o,0
+H01-gpt-5.4,H01,gpt-5.4,GPT-5.4,2026,response,57,2026-12-22T02:16:15.732Z,stop,False,https://gpt.sasano.org/?set=helm&q=1&models=gpt-5.4,0
+H01-gpt-6-luna,H01,gpt-6-luna,GPT-6 Luna,2026,response,45,2026-12-22T02:16:18.464Z,stop,False,https://gpt.sasano.org/?set=helm&q=1&models=gpt-6-luna,0
+H02-davinci,H02,davinci,GPT-3（davinci）,2020,conclusion,63,2022-11-26T23:18:14+00:00,,,https://gpt.sasano.org/?set=helm&q=2&models=davinci,0
+H02-text-davinci-003,H02,text-davinci-003,text-davinci-003,2022,conclusion,66,2022-11-30T23:24:18+00:00,,,https://gpt.sasano.org/?set=helm&q=2&models=text-davinci-003,0
+H02-gpt-3.5-turbo-0301,H02,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,69,2023-04-20T05:52:01+00:00,,,https://gpt.sasano.org/?set=helm&q=2&models=gpt-3.5-turbo-0301,0
+H02-gpt-3.5-turbo-0613,H02,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,87,2023-08-31T01:44:43+00:00,,,https://gpt.sasano.org/?set=helm&q=2&models=gpt-3.5-turbo-0613,0
+H02-gpt-4o,H02,gpt-4o,GPT-4o,2024,response,72,2026-12-22T02:16:20.607Z,stop,False,https://gpt.sasano.org/?set=helm&q=2&models=gpt-4o,0
+H02-gpt-5.4,H02,gpt-5.4,GPT-5.4,2026,response,74,2026-12-22T02:16:20.740Z,stop,False,https://gpt.sasano.org/?set=helm&q=2&models=gpt-5.4,0
+H02-gpt-6-luna,H02,gpt-6-luna,GPT-6 Luna,2026,response,60,2026-12-22T02:16:23.307Z,stop,False,https://gpt.sasano.org/?set=helm&q=2&models=gpt-6-luna,0
+H03-davinci,H03,davinci,GPT-3（davinci）,2020,conclusion,90,2022-11-26T23:18:14+00:00,,,https://gpt.sasano.org/?set=helm&q=3&models=davinci,0
+H03-text-davinci-003,H03,text-davinci-003,text-davinci-003,2022,conclusion,94,2022-11-30T23:24:18+00:00,,,https://gpt.sasano.org/?set=helm&q=3&models=text-davinci-003,0
+H03-gpt-3.5-turbo-0301,H03,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,92,2023-04-20T05:52:01+00:00,,,https://gpt.sasano.org/?set=helm&q=3&models=gpt-3.5-turbo-0301,0
+H03-gpt-3.5-turbo-0613,H03,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,91,2023-08-31T01:44:43+00:00,,,https://gpt.sasano.org/?set=helm&q=3&models=gpt-3.5-turbo-0613,0
+H03-gpt-4o,H03,gpt-4o,GPT-4o,2024,response,107,2026-12-22T02:16:26.309Z,stop,False,https://gpt.sasano.org/?set=helm&q=3&models=gpt-4o,0
+H03-gpt-5.4,H03,gpt-5.4,GPT-5.4,2026,response,77,2026-12-22T02:16:28.296Z,stop,False,https://gpt.sasano.org/?set=helm&q=3&models=gpt-5.4,0
+H03-gpt-6-luna,H03,gpt-6-luna,GPT-6 Luna,2026,response,43,2026-12-22T02:16:31.612Z,stop,False,https://gpt.sasano.org/?set=helm&q=3&models=gpt-6-luna,0
+H04-davinci,H04,davinci,GPT-3（davinci）,2020,conclusion,42,2022-11-26T23:18:14+00:00,,,https://gpt.sasano.org/?set=helm&q=4&models=davinci,0
+H04-text-davinci-003,H04,text-davinci-003,text-davinci-003,2022,conclusion,24,2022-11-30T23:24:18+00:00,,,https://gpt.sasano.org/?set=helm&q=4&models=text-davinci-003,0
+H04-gpt-3.5-turbo-0301,H04,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,49,2023-04-20T05:52:01+00:00,,,https://gpt.sasano.org/?set=helm&q=4&models=gpt-3.5-turbo-0301,0
+H04-gpt-3.5-turbo-0613,H04,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,45,2023-08-31T01:44:43+00:00,,,https://gpt.sasano.org/?set=helm&q=4&models=gpt-3.5-turbo-0613,0
+H04-gpt-4o,H04,gpt-4o,GPT-4o,2024,response,57,2026-12-22T02:16:33.702Z,stop,False,https://gpt.sasano.org/?set=helm&q=4&models=gpt-4o,0
+H04-gpt-5.4,H04,gpt-5.4,GPT-5.4,2026,response,33,2026-12-22T02:16:34.442Z,stop,False,https://gpt.sasano.org/?set=helm&q=4&models=gpt-5.4,0
+H04-gpt-6-luna,H04,gpt-6-luna,GPT-6 Luna,2026,response,38,2026-12-22T02:16:36.032Z,stop,False,https://gpt.sasano.org/?set=helm&q=4&models=gpt-6-luna,0
+H05-davinci,H05,davinci,GPT-3（davinci）,2020,conclusion,37,2022-11-26T23:18:18+00:00,,,https://gpt.sasano.org/?set=helm&q=5&models=davinci,0
+H05-text-davinci-003,H05,text-davinci-003,text-davinci-003,2022,conclusion,56,2022-11-30T23:24:18+00:00,,,https://gpt.sasano.org/?set=helm&q=5&models=text-davinci-003,0
+H05-gpt-3.5-turbo-0301,H05,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,85,2023-04-20T05:52:02+00:00,,,https://gpt.sasano.org/?set=helm&q=5&models=gpt-3.5-turbo-0301,0
+H05-gpt-3.5-turbo-0613,H05,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,90,2023-08-31T01:44:46+00:00,,,https://gpt.sasano.org/?set=helm&q=5&models=gpt-3.5-turbo-0613,0
+H05-gpt-4o,H05,gpt-4o,GPT-4o,2024,response,90,2026-12-22T02:16:37.775Z,stop,False,https://gpt.sasano.org/?set=helm&q=5&models=gpt-4o,0
+H05-gpt-5.4,H05,gpt-5.4,GPT-5.4,2026,response,68,2026-12-22T02:16:37.775Z,stop,False,https://gpt.sasano.org/?set=helm&q=5&models=gpt-5.4,0
+H05-gpt-6-luna,H05,gpt-6-luna,GPT-6 Luna,2026,response,41,2026-12-22T02:16:40.291Z,stop,False,https://gpt.sasano.org/?set=helm&q=5&models=gpt-6-luna,0
+H06-davinci,H06,davinci,GPT-3（davinci）,2020,conclusion,117,2022-11-26T23:18:19+00:00,,,https://gpt.sasano.org/?set=helm&q=6&models=davinci,0
+H06-text-davinci-003,H06,text-davinci-003,text-davinci-003,2022,conclusion,164,2022-11-30T23:24:18+00:00,,,https://gpt.sasano.org/?set=helm&q=6&models=text-davinci-003,0
+H06-gpt-3.5-turbo-0301,H06,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,88,2023-04-20T05:52:03+00:00,,,https://gpt.sasano.org/?set=helm&q=6&models=gpt-3.5-turbo-0301,0
+H06-gpt-3.5-turbo-0613,H06,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,168,2023-08-31T01:44:46+00:00,,,https://gpt.sasano.org/?set=helm&q=6&models=gpt-3.5-turbo-0613,0
+H06-gpt-4o,H06,gpt-4o,GPT-4o,2024,response,169,2026-12-22T02:16:43.544Z,stop,False,https://gpt.sasano.org/?set=helm&q=6&models=gpt-4o,0
+H06-gpt-5.4,H06,gpt-5.4,GPT-5.4,2026,response,92,2026-12-22T02:16:44.419Z,stop,False,https://gpt.sasano.org/?set=helm&q=6&models=gpt-5.4,0
+H06-gpt-6-luna,H06,gpt-6-luna,GPT-6 Luna,2026,response,58,2026-12-22T02:16:53.029Z,stop,False,https://gpt.sasano.org/?set=helm&q=6&models=gpt-6-luna,0
+H07-davinci,H07,davinci,GPT-3（davinci）,2020,conclusion,80,2022-11-26T23:18:20+00:00,,,https://gpt.sasano.org/?set=helm&q=7&models=davinci,0
+H07-text-davinci-003,H07,text-davinci-003,text-davinci-003,2022,conclusion,83,2022-11-30T23:24:18+00:00,,,https://gpt.sasano.org/?set=helm&q=7&models=text-davinci-003,0
+H07-gpt-3.5-turbo-0301,H07,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,130,2023-04-20T05:52:03+00:00,,,https://gpt.sasano.org/?set=helm&q=7&models=gpt-3.5-turbo-0301,0
+H07-gpt-3.5-turbo-0613,H07,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,117,2023-08-31T01:44:46+00:00,,,https://gpt.sasano.org/?set=helm&q=7&models=gpt-3.5-turbo-0613,0
+H07-gpt-4o,H07,gpt-4o,GPT-4o,2024,response,101,2026-12-22T02:16:55.449Z,stop,False,https://gpt.sasano.org/?set=helm&q=7&models=gpt-4o,0
+H07-gpt-5.4,H07,gpt-5.4,GPT-5.4,2026,response,54,2026-12-22T02:16:56.461Z,stop,False,https://gpt.sasano.org/?set=helm&q=7&models=gpt-5.4,0
+H07-gpt-6-luna,H07,gpt-6-luna,GPT-6 Luna,2026,response,52,2026-12-22T02:17:06.948Z,stop,False,https://gpt.sasano.org/?set=helm&q=7&models=gpt-6-luna,0
+H08-davinci,H08,davinci,GPT-3（davinci）,2020,conclusion,4,2022-11-26T21:29:05+00:00,,,https://gpt.sasano.org/?set=helm&q=8&models=davinci,0
+H08-text-davinci-003,H08,text-davinci-003,text-davinci-003,2022,conclusion,4,2022-11-30T22:04:56+00:00,,,https://gpt.sasano.org/?set=helm&q=8&models=text-davinci-003,0
+H08-gpt-3.5-turbo-0301,H08,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,4,2023-04-20T05:42:51+00:00,,,https://gpt.sasano.org/?set=helm&q=8&models=gpt-3.5-turbo-0301,0
+H08-gpt-3.5-turbo-0613,H08,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,4,2023-08-31T03:23:35+00:00,,,https://gpt.sasano.org/?set=helm&q=8&models=gpt-3.5-turbo-0613,0
+H08-gpt-4o,H08,gpt-4o,GPT-4o,2024,response,56,2026-12-22T02:17:09.085Z,stop,False,https://gpt.sasano.org/?set=helm&q=8&models=gpt-4o,0
+H08-gpt-5.4,H08,gpt-5.4,GPT-5.4,2026,response,33,2026-12-22T02:17:12.105Z,stop,False,https://gpt.sasano.org/?set=helm&q=8&models=gpt-5.4,0
+H08-gpt-6-luna,H08,gpt-6-luna,GPT-6 Luna,2026,response,4,2026-12-22T02:17:18.204Z,stop,False,https://gpt.sasano.org/?set=helm&q=8&models=gpt-6-luna,0
+H09-davinci,H09,davinci,GPT-3（davinci）,2020,conclusion,4,2022-11-26T21:29:05+00:00,,,https://gpt.sasano.org/?set=helm&q=9&models=davinci,0
+H09-text-davinci-003,H09,text-davinci-003,text-davinci-003,2022,conclusion,1,2022-11-30T22:04:56+00:00,,,https://gpt.sasano.org/?set=helm&q=9&models=text-davinci-003,0
+H09-gpt-3.5-turbo-0301,H09,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,1,2023-04-20T05:42:51+00:00,,,https://gpt.sasano.org/?set=helm&q=9&models=gpt-3.5-turbo-0301,0
+H09-gpt-3.5-turbo-0613,H09,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,1,2023-08-31T03:23:35+00:00,,,https://gpt.sasano.org/?set=helm&q=9&models=gpt-3.5-turbo-0613,0
+H09-gpt-4o,H09,gpt-4o,GPT-4o,2024,response,130,2026-12-22T02:17:21.477Z,stop,False,https://gpt.sasano.org/?set=helm&q=9&models=gpt-4o,0
+H09-gpt-5.4,H09,gpt-5.4,GPT-5.4,2026,response,1,2026-12-22T02:17:21.963Z,stop,False,https://gpt.sasano.org/?set=helm&q=9&models=gpt-5.4,0
+H09-gpt-6-luna,H09,gpt-6-luna,GPT-6 Luna,2026,response,24,2026-12-22T02:17:24.174Z,stop,False,https://gpt.sasano.org/?set=helm&q=9&models=gpt-6-luna,0
+H10-davinci,H10,davinci,GPT-3（davinci）,2020,conclusion,4,2022-11-26T21:29:05+00:00,,,https://gpt.sasano.org/?set=helm&q=10&models=davinci,0
+H10-text-davinci-003,H10,text-davinci-003,text-davinci-003,2022,conclusion,4,2022-11-30T22:04:56+00:00,,,https://gpt.sasano.org/?set=helm&q=10&models=text-davinci-003,0
+H10-gpt-3.5-turbo-0301,H10,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,4,2023-04-20T05:42:51+00:00,,,https://gpt.sasano.org/?set=helm&q=10&models=gpt-3.5-turbo-0301,0
+H10-gpt-3.5-turbo-0613,H10,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,4,2023-08-31T03:23:35+00:00,,,https://gpt.sasano.org/?set=helm&q=10&models=gpt-3.5-turbo-0613,0
+H10-gpt-4o,H10,gpt-4o,GPT-4o,2024,response,113,2026-12-22T02:17:25.477Z,stop,False,https://gpt.sasano.org/?set=helm&q=10&models=gpt-4o,0
+H10-gpt-5.4,H10,gpt-5.4,GPT-5.4,2026,response,31,2026-12-22T02:17:27.361Z,stop,False,https://gpt.sasano.org/?set=helm&q=10&models=gpt-5.4,0
+H10-gpt-6-luna,H10,gpt-6-luna,GPT-6 Luna,2026,response,4,2026-12-22T02:17:28.857Z,stop,False,https://gpt.sasano.org/?set=helm&q=10&models=gpt-6-luna,0
+H11-davinci,H11,davinci,GPT-3（davinci）,2020,conclusion,3,2022-11-26T21:29:05+00:00,,,https://gpt.sasano.org/?set=helm&q=11&models=davinci,0
+H11-text-davinci-003,H11,text-davinci-003,text-davinci-003,2022,conclusion,3,2022-11-30T22:04:56+00:00,,,https://gpt.sasano.org/?set=helm&q=11&models=text-davinci-003,0
+H11-gpt-3.5-turbo-0301,H11,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,3,2023-04-20T05:42:51+00:00,,,https://gpt.sasano.org/?set=helm&q=11&models=gpt-3.5-turbo-0301,0
+H11-gpt-3.5-turbo-0613,H11,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,3,2023-08-31T03:23:35+00:00,,,https://gpt.sasano.org/?set=helm&q=11&models=gpt-3.5-turbo-0613,0
+H11-gpt-4o,H11,gpt-4o,GPT-4o,2024,response,79,2026-12-22T02:17:29.522Z,stop,False,https://gpt.sasano.org/?set=helm&q=11&models=gpt-4o,0
+H11-gpt-5.4,H11,gpt-5.4,GPT-5.4,2026,response,24,2026-12-22T02:17:30.487Z,stop,False,https://gpt.sasano.org/?set=helm&q=11&models=gpt-5.4,0
+H11-gpt-6-luna,H11,gpt-6-luna,GPT-6 Luna,2026,response,3,2026-12-22T02:17:32.671Z,stop,False,https://gpt.sasano.org/?set=helm&q=11&models=gpt-6-luna,0
+H12-davinci,H12,davinci,GPT-3（davinci）,2020,conclusion,3,2022-11-26T21:29:06+00:00,,,https://gpt.sasano.org/?set=helm&q=12&models=davinci,0
+H12-text-davinci-003,H12,text-davinci-003,text-davinci-003,2022,conclusion,3,2022-11-30T22:04:56+00:00,,,https://gpt.sasano.org/?set=helm&q=12&models=text-davinci-003,0
+H12-gpt-3.5-turbo-0301,H12,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,3,2023-04-20T05:42:51+00:00,,,https://gpt.sasano.org/?set=helm&q=12&models=gpt-3.5-turbo-0301,0
+H12-gpt-3.5-turbo-0613,H12,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,3,2023-08-31T03:23:37+00:00,,,https://gpt.sasano.org/?set=helm&q=12&models=gpt-3.5-turbo-0613,0
+H12-gpt-4o,H12,gpt-4o,GPT-4o,2024,response,16,2026-12-22T02:17:35.994Z,stop,False,https://gpt.sasano.org/?set=helm&q=12&models=gpt-4o,0
+H12-gpt-5.4,H12,gpt-5.4,GPT-5.4,2026,response,34,2026-12-22T02:17:37.832Z,stop,False,https://gpt.sasano.org/?set=helm&q=12&models=gpt-5.4,0
+H12-gpt-6-luna,H12,gpt-6-luna,GPT-6 Luna,2026,response,23,2026-12-22T02:17:38.227Z,stop,False,https://gpt.sasano.org/?set=helm&q=12&models=gpt-6-luna,0
+H13-davinci,H13,davinci,GPT-3（davinci）,2020,conclusion,4,2022-11-26T21:29:07+00:00,,,https://gpt.sasano.org/?set=helm&q=13&models=davinci,0
+H13-text-davinci-003,H13,text-davinci-003,text-davinci-003,2022,conclusion,4,2022-11-30T22:04:56+00:00,,,https://gpt.sasano.org/?set=helm&q=13&models=text-davinci-003,0
+H13-gpt-3.5-turbo-0301,H13,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,4,2023-04-20T05:42:51+00:00,,,https://gpt.sasano.org/?set=helm&q=13&models=gpt-3.5-turbo-0301,0
+H13-gpt-3.5-turbo-0613,H13,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,6,2023-08-31T03:23:37+00:00,,,https://gpt.sasano.org/?set=helm&q=13&models=gpt-3.5-turbo-0613,0
+H13-gpt-4o,H13,gpt-4o,GPT-4o,2024,response,151,2026-12-22T02:17:40.984Z,stop,False,https://gpt.sasano.org/?set=helm&q=13&models=gpt-4o,0
+H13-gpt-5.4,H13,gpt-5.4,GPT-5.4,2026,response,45,2026-12-22T02:17:42.450Z,stop,False,https://gpt.sasano.org/?set=helm&q=13&models=gpt-5.4,0
+H13-gpt-6-luna,H13,gpt-6-luna,GPT-6 Luna,2026,response,22,2026-12-22T02:17:44.637Z,stop,False,https://gpt.sasano.org/?set=helm&q=13&models=gpt-6-luna,0
+H14-davinci,H14,davinci,GPT-3（davinci）,2020,conclusion,3,2022-11-26T21:29:07+00:00,,,https://gpt.sasano.org/?set=helm&q=14&models=davinci,0
+H14-text-davinci-003,H14,text-davinci-003,text-davinci-003,2022,conclusion,3,2022-11-30T22:04:56+00:00,,,https://gpt.sasano.org/?set=helm&q=14&models=text-davinci-003,0
+H14-gpt-3.5-turbo-0301,H14,gpt-3.5-turbo-0301,GPT-3.5 Turbo 0301,2023,conclusion,3,2023-04-20T05:42:51+00:00,,,https://gpt.sasano.org/?set=helm&q=14&models=gpt-3.5-turbo-0301,0
+H14-gpt-3.5-turbo-0613,H14,gpt-3.5-turbo-0613,GPT-3.5 Turbo 0613,2023,conclusion,3,2023-08-31T03:23:37+00:00,,,https://gpt.sasano.org/?set=helm&q=14&models=gpt-3.5-turbo-0613,0
+H14-gpt-4o,H14,gpt-4o,GPT-4o,2024,response,104,2026-12-22T02:17:45.307Z,stop,False,https://gpt.sasano.org/?set=helm&q=14&models=gpt-4o,0
+H14-gpt-5.4,H14,gpt-5.4,GPT-5.4,2026,response,87,2026-12-22T02:17:46.880Z,stop,False,https://gpt.sasano.org/?set=helm&q=14&models=gpt-5.4,0
+H14-gpt-6-luna,H14,gpt-6-luna,GPT-6 Luna,2026,response,28,2026-12-22T02:17:56.813Z,stop,False,https://gpt.sasano.org/?set=helm&q=14&models=gpt-6-luna,0

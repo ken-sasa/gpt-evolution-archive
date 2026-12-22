@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite GPT Evolution Archive and include the record ID for individual examples."
+type: dataset
+title: "GPT Evolution Archive"
+version: "1.0.0"
+authors:
+  - family-names: Sasano
+    given-names: Kento
+    affiliation: Okayama University
+    orcid: "https://orcid.org/0009-0009-3853-8029"
+url: "https://gpt.sasano.org/"
+abstract: "A collection of 280 records across 17 GPT model identifiers, covering two 14-question sets with Japanese annotations and translations."
+keywords:
+  - large language models
+  - historical comparison
+  - generative AI
+  - Japanese
+  - GPT
