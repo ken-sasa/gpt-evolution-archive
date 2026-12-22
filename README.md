@@ -1,6 +1,6 @@
 # GPT Evolution Archive
 
-[Webサイト](https://gpt.sasano.org/) · [モデル一覧](https://gpt.sasano.org/?page=models) · [収集方法](https://gpt.sasano.org/?page=method) · [English](#english)
+[Webサイト](https://gpt.sasano.org/) · [モデル一覧](https://gpt.sasano.org/?page=models) · [収集方法](https://gpt.sasano.org/?page=method) · [Zenodo](https://doi.org/10.5281/zenodo.25528371) · [English](#english)
 
 同じ問いに、歴代のGPTはどう答えたか。笹埜健斗ラボが公開記録と独自取得した回答を整理した比較資料です。
 
@@ -43,7 +43,7 @@ python -m http.server 8080 --bind 127.0.0.1 --directory site
 
 ## 引用
 
-笹埜健斗（2026）『GPT Evolution Archive』v1.0.0、笹埜健斗ラボ、https://gpt.sasano.org/
+笹埜健斗（2026）『GPT Evolution Archive』v1.0.0［データセット］．Zenodo．[https://doi.org/10.5281/zenodo.25528371](https://doi.org/10.5281/zenodo.25528371)
 
 個別の記録には記録IDも添えてください。例　`P10-gpt-4o`
 

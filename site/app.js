@@ -9,6 +9,8 @@ let set=params.get('set')==='helm'?1:0
 const index=Number(params.get('q'))
 const questionId=(s,n)=>(s?'H':'P')+pad(n)
 const home='https://gpt.sasano.org/'
+const doiUrl=$('link[rel="cite-as"]').href
+const repository=$('footer .repository').href
 const recordId=(s,n,m)=>questionId(s,n)+'-'+m
 function copyButton(b,value){
  b.onclick=async()=>{
@@ -31,9 +33,10 @@ $('#close').onclick=()=>modal.close()
 modal.onclick=e=>{if(e.target===modal){const b=modal.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)modal.close()}}
 $('#cite').onclick=()=>{
  const n=!topic&&collection[set][index-1]
- const ref=home+(n?addr(set,index):'')
- const label='笹埜健斗（2026）『GPT Evolution Archive』'+(n?'「'+n.title+'」（'+labels[set]+'・第'+index+'問）':'')+'．2026年12月22日版．'+ref
- dialog('この研究を引用する','<p class="fine">引用例</p><p id="ref">'+esc(label)+'</p><p class="fine">個別の記録には、記録IDと出典を添えてください。</p><div class="actions"><button class="btn hot" id="copy">引用情報をコピー</button><a href="citation.bib" class="btn" download>BibTeX</a><a href="?page=method" class="link">出典</a></div>')
+ const citation='笹埜健斗（2026）『GPT Evolution Archive』v1.0.0［データセット］．Zenodo．'
+ const detail=n?'「'+n.title+'」（'+labels[set]+'・第'+index+'問） '+home+addr(set,index):''
+ const label=citation+doiUrl+(n?'\n'+detail:'')
+ dialog('この研究を引用する','<p id="ref">'+esc(citation)+'<a class="link" href="'+doiUrl+'">'+doiUrl+'</a>'+(n?'<br>'+esc(detail):'')+'</p><p class="fine">個別の記録には、記録IDと出典を添えてください。</p><div class="actions"><button class="btn hot" id="copy">引用情報をコピー</button><a href="citation.bib" class="btn" download>BibTeX</a><a href="?page=method" class="link">出典</a></div>')
  $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(label);$('#copy').textContent='コピーしました'}catch{window.getSelection().selectAllChildren($('#ref'));$('#copy').textContent='選択した文字をコピーしてください'}}
 }
 $('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'))
@@ -127,6 +130,7 @@ const about=`<p class="lead">同じ50語でも、同じように物語を語れ�
 <p>GPT Evolution Archiveは、過去の公開記録と独自に取得した回答を保存し、同じ問いに対する世代ごとの違いを調べます。</p>
 <p><a href="https://sasano.org/projects/mibo">MIBO</a>は、主要な生成AIに同じ質問を繰り返し、回答や引用先の変化を追います。</p>
 
+<h2>研究データ</h2><p>${ext(doiUrl,'Zenodo（v1.0.0）')}　${ext(repository,'GitHub')}</p>
 <h2>研究主体</h2><p>笹埜健斗ラボ　笹埜 健斗（岡山大学）</p>
 <p><a href="https://sasano.org/">研究室のウェブサイト ↗</a>　<a href="?page=method">収集方法と出典 →</a></p>`
 const method=`<p class="lead">英語で与えた共通の問いと、各モデルの応答を対にして記録しました。2組の質問は内容も対象モデルも異なります。</p>
@@ -141,7 +145,7 @@ const method=`<p class="lead">英語で与えた共通の問いと、各モデ�
 <p>2026年12月22日にVercel AI Gateway経由で追加回答を取得しました。初回はユーザーメッセージ1件のみで、システム指示は追加していません。英語原文の語数は空白で区切った数です。公式掲載分は段落やリストをテキストに整形して数えました。各モデルの年は初出年の目安で、回答が生成された年とは異なる場合があります。</p>
 <p>出力上限や時間切れが発生した5件のうち、1件は同じ質問を再送した回答を採用しました。4件は初回の記録を残し、同じモデルに続きを求めた応答を別に示しました。続きは語数と記録数に含めていません。</p>
 <p>回答例は原則として各組み合わせにつき1件です。取得時期、API形式、出力上限、生成条件が異なるため、モデルの一般的な性能順位を示すものではありません。日本語訳は機械翻訳で、原文の文体や詩の韻が変わる場合があります。回答の内容や参考文献の正確性は保証されません。</p>
-<h2>記録IDと引用</h2><p>PはOpenAI Progress、HはHELM Classicです。例えば「P10-gpt-4o」は第10問に対するGPT-4oの記録です。各回答の「記録情報」でIDを確認できます。</p><p><a href="citation.bib" download>BibTeXを保存</a></p>
+<h2>記録IDと引用</h2><p>PはOpenAI Progress、HはHELM Classicです。例えば「P10-gpt-4o」は第10問に対するGPT-4oの記録です。各回答の「記録情報」でIDを確認できます。</p><p>${ext(doiUrl,'Zenodo（v1.0.0）')}　${ext(repository,'GitHub')}　<a href="citation.bib" download>BibTeXを保存</a></p>
 <p>2026年12月22日版。公開版では独自取得154件と、原典に基づく観察メモ・結論126件を区別しています。収録内容の指摘やお問い合わせは <a href="https://sasano.org/">笹埜健斗ラボ ↗</a> へお願いします。</p>`
 function documentPage(){
  const intro=topic==='about',title=intro?'研究概要':'収集方法と出典'

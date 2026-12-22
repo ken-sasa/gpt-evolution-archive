@@ -3,6 +3,9 @@ message: "Please cite GPT Evolution Archive and include the record ID for indivi
 type: dataset
 title: "GPT Evolution Archive"
 version: "1.0.0"
+date-released: 2026-12-22
+doi: "10.5281/zenodo.25528371"
+repository-code: "https://github.com/ken-sasa/gpt-evolution-archive"
 authors:
   - family-names: Sasano
     given-names: Kento

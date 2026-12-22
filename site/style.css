@@ -66,7 +66,9 @@ footer .wrap{display:grid;grid-template-columns:1fr auto;gap:24px}
 footer p,.fine,.source,.notice{color:var(--mut);font-size:13px;line-height:1.8}
 footer p{margin-top:12px}
 .links{display:flex;align-items:start;gap:25px;font-size:14px}
-.edition{font-size:11px;grid-column:1/-1;color:var(--mut)}
+.edition{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline;font-size:12px;letter-spacing:.025em;grid-column:1/-1;color:var(--mut)}
+.edition a{overflow-wrap:anywhere;color:#b43413}
+.edition a:hover{text-decoration:underline;text-underline-offset:4px}
 .back{gap:8px;color:var(--mut);font-size:14px;margin:34px 0 48px}
 .back .arr{transform:rotate(180deg)}
 .metahead{max-width:970px}
